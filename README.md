@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am a B.Tech student, currently in my 4th semester. <br>I have done a diploma before my graduation.<br>Currently i am learning about AWS services with hands on practicals.<br>I am working on a Data Analytics project with my classmates.<br>I have full stack web development skills.<br>I am looking for an internship in Data Engineering field.
+I am a B.Tech student, currently in my 5th semester. <br>I have done a diploma before my graduation.<br>Currently i am learning about AWS ML services with hands on practicals.<br>I am working on a Data Analytics project with my classmates.<br>I have full stack web development skills.<br>I am looking for an internship in Data Engineering field.
 
 
 ## 🌐 Socials:
